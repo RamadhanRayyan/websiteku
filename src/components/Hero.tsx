@@ -7,7 +7,7 @@ export default function Hero() {
         <div className="mb-8 inline-block">
           <div className="w-48 h-48 mx-auto rounded-full bg-gradient-to-br from-blue-400 to-purple-500 p-1 shadow-2xl animate-float">
             <img
-              src="/foto guwa.jpg"
+              src="/fotoku_11zon.jpg"
               alt="Muhammad Ramadhan Rayyan"
               className="w-full h-full rounded-full object-cover"
             />
